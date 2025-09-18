@@ -1,0 +1,12 @@
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\PackFR Script.dll
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\PackFR Script.pdb
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\NativeUI.dll
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\ScriptHookVDotNet2.dll
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\ScriptHookVDotNet2.xml
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\obj\Debug\PackFR Script.csproj.AssemblyReference.cache
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\obj\Debug\PackFR Script.csproj.CoreCompileInputs.cache
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\obj\Debug\PackFR S.611BAE35.Up2Date
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\obj\Debug\PackFR Script.dll
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\obj\Debug\PackFR Script.pdb
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\WindowsInput.dll
+C:\Users\Corentin\source\repos\PackFR Script\PackFR Script\bin\Debug\WindowsInput.xml
